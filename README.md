@@ -38,6 +38,7 @@ Awesome AI Agents 致力于收录和整理各类 AI Agent 项目，聚焦自动�
   通用型 AI Agent，支持多领域自动化任务，适用于数据分析、教育、B2B 研究等多场景。
 - **[Lovart（AI 设计 Agent）](https://www.lovart.ai/)**  
   新一代 AI 设计 Agent，支持自动化创意生成与多场景设计协作，助力极致创意与高效设计落地。
+- **[ReMynd](https://remyndai.com)** - macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。
 
 ---
 
